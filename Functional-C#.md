@@ -1,0 +1,3 @@
+-> railway oriented programming
+-> referential transparency 
+-> memoization
