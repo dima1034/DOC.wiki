@@ -15,6 +15,7 @@
 
 Higher order function
 - takes functions as arguments. 
+
 Higher order template funcion (the way to apply partial function application)
 
 public **FUNC<A, B>** some => **arg1 => scale(arg1)** // take arg1 as input
